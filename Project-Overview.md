@@ -1,5 +1,3 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
 TBD: Add your project overview, including goals and motivation.
 Include at least one block diagram showing all hardware components and interactions.
@@ -38,8 +36,9 @@ We request X additional repositories for application Y and Z.
 TBD: Fill in this section for group projects, delete it for individual projects
 
 ## Team project members:
+Gautama Gandhi (Embedded Firmware Engineer) (Email: gaga4723@colorado.edu)
 
-TBD: list members.  List high level role in the project for each member
+Chinmay Shalawadi (Embedded Firmware Engineer) (Email: chsh1552@colorado.edu)
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
