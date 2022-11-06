@@ -3,12 +3,20 @@ TBD: Add your project overview, including goals and motivation.
 Include at least one block diagram showing all hardware components and interactions.
 
 ## Project Goals
-1. 
-2. 
+1. Building custom Linux images for hardware using Buildroot 
+2. Successfully capturing image data using a camera
+3. Establishing a client-server communication to stream captured image data
+4. Rendering the image on an RGB matrix display
 
 ## Stretch Goals
 1. Implementation of Linux Kernel Module for the WS2812 LED matrix (Implementing 1 wire protocol) (Mechanism)
 2. Adding a User Space library to accompany the Kernel module (Policy)
+
+## Project Motivation
+1. Understanding the kernel build process for hardware platforms.
+2. Effectively utilise open source Kernel modules and application code.
+3. Enhance our Linux System Programming skills 
+4. Getting a better understanding of the topics discussed as part of the coursework (socket programming, device drivers, file operations)
 
 # Block Diagram
 <img size="50%"  src="images/aesdflat2small.png">
@@ -17,20 +25,21 @@ Include at least one block diagram showing all hardware components and interacti
 We plan to use Buildroot as the build system for out project.
 
 # Hardware Platform
-We plan on using Raspberry Pi as the hardware platform for our project.
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+We plan on using Raspberry Pi 4B as the hardware platform for our project.
 
 # Open Source Projects Used
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
 
 # Previously Discussed Content
-- Custom Linux Image build creation using Buildroot 
-- Socket Programming
-- 
+- Custom Linux Image build creation using Buildroot (Assignments 4, 5, 7, 8 and 9)
+- Socket Programming (Assignments 5 and 6)
+- Linux Device Drivers (Assignments 7, 8 and 9)
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+- Building a Linux image for hardware platform
+- Interfacing an RGB LED matrix using GPIO
+- Interfacing Camera Driver
+- Socket client implementation
 
 # Shared Material
 NA
