@@ -4,10 +4,10 @@ Include at least one block diagram showing all hardware components and interacti
 
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+We plan to use Buildroot as the build system for out project.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Supported-Hardware).
+We plan on using Raspberry Pi as the hardware platform for our project.
 
 TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
 
