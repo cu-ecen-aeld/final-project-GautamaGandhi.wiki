@@ -1,5 +1,6 @@
 # Overview
-The project aims to stream images over a socket connection and render them on a LED matrix. The streaming works on a client-server model where the server captures the images from a USB Camera. The images are transferred to the client over a socket connection. This image data is rendered on the LED matrix. The image data is processed on the server to match the spec of the LED matrix before transmission.    
+The project aims to stream images over a socket connection and render them on a LED matrix. The streaming works on a client-server model where the server captures the images from a USB Camera. The images are transferred to the client over a socket connection. This image data is rendered on the LED matrix. The image data is processed on the server to match the spec of the LED matrix before transmission.
+The client and server applications are a part of minimal Linux images built using Buildroot. These images are deployed on Raspberry Pis. 
 
 ## Project Goals
 1. Building custom Linux images for hardware using Buildroot 
