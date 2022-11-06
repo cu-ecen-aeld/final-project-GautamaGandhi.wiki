@@ -3,7 +3,7 @@ TBD: Add your project overview, including goals and motivation.
 Include at least one block diagram showing all hardware components and interactions.
 
 # Block Diagram
-<img size="50%"  src="images/aesdflat2.png">
+<img size="50%"  src="images/aesdflat2small.png">
 
 # Target Build System
 We plan to use Buildroot as the build system for out project.
