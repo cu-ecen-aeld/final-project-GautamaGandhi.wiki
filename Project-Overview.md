@@ -19,7 +19,7 @@ Include at least one block diagram showing all hardware components and interacti
 4. Getting a better understanding of the topics discussed as part of the coursework (socket programming, device drivers, file operations)
 
 # Block Diagram
-<img size="50%"  src="images/aesdflat2small.png">
+<img size="50%"  src="images/aesdflat2smallt.png">
 
 # Target Build System
 We plan to use Buildroot as the build system for out project.
