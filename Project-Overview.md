@@ -28,7 +28,7 @@ We plan to use Buildroot as the build system for our project.
 We plan on using Raspberry Pi 4B as the hardware platform for our project.
 
 # Open Source Projects Used
-TBD: Mention any open-source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+- WS2812 Userspace Driver - https://github.com/jgarff/rpi_ws281x
 
 # Previously Discussed Content
 - Custom Linux Image build creation using Buildroot (Assignments 4, 5, 7, 8 and 9)
