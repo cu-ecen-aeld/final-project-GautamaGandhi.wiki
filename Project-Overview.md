@@ -2,6 +2,7 @@
 TBD: Add your project overview, including goals and motivation.
 Include at least one block diagram showing all hardware components and interactions.
 
+# Block Diagram
 
 # Target Build System
 We plan to use Buildroot as the build system for out project.
