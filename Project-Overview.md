@@ -1,4 +1,5 @@
 # Overview
+The project aims to stream images over a socket connection and render them on a LED matrix. The streaming works on a client-server model where the server captures the images from a USB Camera. The images are transferred to the client over a socket connection. This image data is rendered on the LED matrix. The image data is processed on the server to match the spec of the LED matrix before transmission.    
 
 ## Project Goals
 1. Building custom Linux images for hardware using Buildroot 
@@ -12,7 +13,7 @@
 
 ## Project Motivation
 1. Understanding the kernel build process for hardware platforms.
-2. Effectively utilise open source Kernel modules and application code.
+2. Effectively utilise open-source Kernel modules and application code.
 3. Enhance our Linux System Programming skills 
 4. Getting a better understanding of the topics discussed as part of the coursework (socket programming, device drivers, file operations)
 
@@ -20,13 +21,13 @@
 <img size="50%"  src="images/aesdflat2smallt.png">
 
 # Target Build System
-We plan to use Buildroot as the build system for out project.
+We plan to use Buildroot as the build system for our project.
 
 # Hardware Platform
 We plan on using Raspberry Pi 4B as the hardware platform for our project.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+TBD: Mention any open-source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
 
 # Previously Discussed Content
 - Custom Linux Image build creation using Buildroot (Assignments 4, 5, 7, 8 and 9)
@@ -34,7 +35,7 @@ TBD: Mention any open source project content you intend to use with the project,
 - Linux Device Drivers (Assignments 7, 8 and 9)
 
 # New Content
-- Building a Linux image for hardware platform
+- Building a Linux image for the hardware platform
 - Interfacing an RGB LED matrix using GPIO
 - Interfacing Camera Driver
 - Socket client implementation
