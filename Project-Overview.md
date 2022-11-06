@@ -41,4 +41,4 @@ Gautama Gandhi (Embedded Firmware Engineer) (Email: gaga4723@colorado.edu)
 Chinmay Shalawadi (Embedded Firmware Engineer) (Email: chsh1552@colorado.edu)
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+The project schedule can be viewed at [Schedule](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/wiki/Project-Schedule)
