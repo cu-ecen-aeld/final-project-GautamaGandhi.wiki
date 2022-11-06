@@ -1,8 +1,3 @@
-This page is a template for final project related scheduling tasks
-
-## Helpful markdown links:
-[organizing-information-with-tables](https://help.github.com/en/articles/organizing-information-with-tables)
-
 ## Status Icons
 Please use these status icons for the status column:
 
@@ -17,8 +12,11 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :x:  | Chinmay| [Buildroot Environment Setup](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1) |
-| Sprint 1     | :x:       | Gautama| [Hardware Circuit Setup](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
-| Sprint 1     | :x:       | Gautama| [Enabling GPIO on Raspberry Pi](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
-| Sprint 1     | :x:                | Chinmay| [SSH into Raspberry Pi](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3) |
+| Sprint 1     | :x:       | Chinmay| [Buildroot Environment Setup](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/1) |
+| Sprint 1     | :x:       | Gautama| [Hardware Circuit Setup](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/2) |
+| Sprint 1     | :x:       | Chinmay| [SSH into Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/4) |
+| Sprint 1     | :x:       | Gautama| [Loading and Verifying Modules Functionality](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/6) |
+| Sprint 2     | :x:       | Gautama| [Enabling GPIO in the Buildroot Kernel Image](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/5) |
+| Sprint 2     | :x:       | Chinmay| [Camera Software Setup](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/3) |
+
 
