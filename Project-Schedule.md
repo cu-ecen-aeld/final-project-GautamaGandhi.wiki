@@ -14,7 +14,7 @@ Please use these status icons for the status column:
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :heavy_check_mark:      | Chinmay| [Buildroot Environment Setup](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/1) |
 | Sprint 1     | :heavy_check_mark:       | Gautama| [Hardware Circuit Setup](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/2) |
-| Sprint 1     | :heavy_plus_sign:     | Chinmay| [SSH into Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/4) |
+| Sprint 1     | :heavy_check_mark:      | Chinmay| [SSH into Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/4) |
 | Sprint 1     | :x:       | Gautama| [Loading and Verifying Modules Functionality](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/6) |
 | Sprint 2     | :x:       | Gautama| [Enabling GPIO in the Buildroot Kernel Image](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/5) |
 | Sprint 2     | :x:       | Chinmay| [Camera Software Setup](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/3) |
