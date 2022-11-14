@@ -16,7 +16,7 @@ Please use these status icons for the status column:
 | Sprint 1     | :heavy_check_mark:       | Gautama| [Hardware Circuit Setup](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/2) |
 | Sprint 1     | :heavy_check_mark:      | Chinmay| [SSH into Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/4) |
 | Sprint 1     | :heavy_check_mark:      | Gautama| [Loading and Verifying Modules Functionality](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/6) |
-| Sprint 2 | :heavy_plus_sign: | Chinmay| [Camera Software Setup](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/3) |
+| Sprint 2 | :heavy_check_mark:  | Chinmay| [Camera Software Setup](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/3) |
 | Sprint 2     | :heavy_plus_sign:    | Gautama| [Enabling GPIO in the Buildroot Kernel Image](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/5) |
 | Sprint 2     | :x:       | Chinmay | [Image RGB Capture and processing](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/7) |
 | Sprint 2     | :heavy_plus_sign:       | Gautama | [Test LED Matrix on Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/8) |
