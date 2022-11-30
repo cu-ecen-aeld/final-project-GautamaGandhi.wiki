@@ -20,8 +20,8 @@ Please use these status icons for the status column:
 | Sprint 2     | :heavy_check_mark:    | Gautama| [Enabling GPIO in the Buildroot Kernel Image](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/5) |
 | Sprint 2     | :heavy_check_mark:       | Gautama | [Test LED Matrix on Raspberry Pi](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/8) |
 | Sprint 3     | :heavy_check_mark:       | Chinmay | [Image RGB Capture and processing](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/7) |
-| Sprint 3     | :heavy_plus_sign:       | Chinmay | [Userspace socket server(initial)](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/9) |
-| Sprint 3     | :heavy_plus_sign:       | Gautama | [Userspace socket client(initial)](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/3) |
+| Sprint 3     | :heavy_check_mark:       | Chinmay | [Userspace socket server](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/9) |
+| Sprint 3     | :heavy_check_mark:       | Gautama | [Userspace socket client](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/3) |
 
 
 
