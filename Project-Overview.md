@@ -19,7 +19,7 @@ The client and server applications are a part of minimal Linux images built usin
 4. Getting a better understanding of the topics discussed as part of the coursework (socket programming, device drivers, file operations)
 
 # Block Diagram
-<img size="50%"  src="images/aesdflat2smallt.png">
+![aesdprojectflat](https://user-images.githubusercontent.com/18268460/205515031-5ecc1799-01a3-41e3-9708-810fa8aeef26.jpg)
 
 # Target Build System
 We plan to use Buildroot as the build system for our project.
