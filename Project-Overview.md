@@ -26,6 +26,7 @@ We plan to use Buildroot as the build system for our project.
 
 # Hardware Platform
 We plan on using Raspberry Pi 4B as the hardware platform for our project.
+Additionally, a Raspberry Pi 3B+ has been used to run OpenWRT Router Firmware
 
 # Open Source Projects Used
 - WS2812 Userspace Driver - https://github.com/jgarff/rpi_ws281x
