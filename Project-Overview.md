@@ -30,6 +30,8 @@ We plan on using Raspberry Pi 4B as the hardware platform for our project.
 # Open Source Projects Used
 - WS2812 Userspace Driver - https://github.com/jgarff/rpi_ws281x
 - Image Resizing Library -  http://github.com/nothings/stb
+- OpenWRT Router Firmware - https://openwrt.org/
+- Node-RED - https://nodered.org/ 
 
 # Previously Discussed Content
 - Custom Linux Image build creation using Buildroot (Assignments 4, 5, 7, 8 and 9)
