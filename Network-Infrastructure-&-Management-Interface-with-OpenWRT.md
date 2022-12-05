@@ -21,8 +21,11 @@ The networks are setup as shown above;
 * Two subnets (192.168.1.x & 192.168.2.x) are set up and tied to the two ethernet interfaces. The WiFi has been tied with the first subnet. 
 * There is a DHCP server running on each of these interfaces. 
 * To enable routing between the two networks, an IP routing rule has been added. This allows the packets from one subnet to be able to reach the other and vice versa. 
+* The WiFi is configured with an SSID and a password.
+* The two Raspberry Pis in the project will connect to the two ethernet interfaces and will be assigned IP Addresses. These IP addresses will be configured to be static.
 
-
+Here is a [YouTube Video](https://youtu.be/_pBf2hGqXL8) with basic setup instructions.
+ 
 # Running Additional Software on the Router
 # Management Interface with TCP Socket 
 ![management_port](https://user-images.githubusercontent.com/18268460/205520316-4a42a2cc-fdb4-47f9-856a-4d06e95a9fba.jpg)
