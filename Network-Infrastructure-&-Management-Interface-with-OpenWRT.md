@@ -1,4 +1,6 @@
 # The Requirement of a Router
+The core of this project is capturing and streaming images over the network. Achieving consistent transfer of images with minimal latency is optimal over a wired network. This will also help capture images at the maximum framerate possible by the camera and transfer them over the network without any glitches. 
+The easy solution is an off-the-shelf router+swtich+AP(Access Point) device where both the client and server Raspberry Pi's can be plugged in and are ready to go. But, a Raspberry Pi can be used as a router with router firmware. [OpenWRT](https://openwrt.org/) is one of the popular firmware available for the Raspberry pi and is extremely versatile. 
 # Why OpenWRT
 # Configuring OpenWRT for the Project
 ![Router Configuration](https://user-images.githubusercontent.com/18268460/205519570-3b8f0668-6a90-4c1c-97f6-148a9a256fe3.jpg)
