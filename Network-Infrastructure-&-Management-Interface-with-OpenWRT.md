@@ -27,5 +27,9 @@ The networks are setup as shown above;
 Here is a [YouTube Video](https://youtu.be/_pBf2hGqXL8) with basic setup instructions.
  
 # Running Additional Software on the Router
+* The opkg package manager can be used to install a lot of the common software and tools like nano, git, sudo, Python, Node.js etc. 
+* We used git to clone the [Node-RED](https://nodered.org/) code base and npm was used to build the code. 
+* Attempts to install Node-RED via npm weren't successful due to dependency issues. 
+
 # Management Interface with TCP Socket 
 ![management_port](https://user-images.githubusercontent.com/18268460/205520316-4a42a2cc-fdb4-47f9-856a-4d06e95a9fba.jpg)
