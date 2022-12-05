@@ -33,3 +33,6 @@ Here is a [YouTube Video](https://youtu.be/_pBf2hGqXL8) with basic setup instruc
 
 # Management Interface with TCP Socket 
 ![management_port](https://user-images.githubusercontent.com/18268460/205520316-4a42a2cc-fdb4-47f9-856a-4d06e95a9fba.jpg)
+* Node-RED is an event-driven programming interface, the programming is done using GUI elements which represent blocks of code and different blocks of code can be connected together to achieve the required functionality. 
+* In our setup, we have a UI with control elements to manage the demo and features. This control/management data is sent over to the client and server over TCP sockets. The client and server implement a secondary management socket on a different thread to receive these messages and act on the main thread which is running the demo. The above diagram shows the implementation. 
+* This issue tracker has screenshots of the software setup (router and Node-RED).
