@@ -5,6 +5,10 @@ The easy solution is an off-the-shelf router+swtich+AP(Access Point) device wher
 
 The firmware is available as a pre-built [image](https://openwrt.org/toh/raspberry_pi_foundation/raspberry_pi) or it can also be built from [source](https://openwrt.org/docs/guide-developer/toolchain/use-buildsystem), similar to using Buildroot. 
 # Why OpenWRT
+* OpenWRT is open-source and is implemented on base Linux. 
+* It allows us to install any other packages and run additional software like MQTT brokers, Management software / Dashboards.
+* There is good community support to help set up the firmware. 
+* Pre-built images are available.
 # Configuring OpenWRT for the Project
 ![Router Configuration](https://user-images.githubusercontent.com/18268460/205519570-3b8f0668-6a90-4c1c-97f6-148a9a256fe3.jpg)
 # Running Additional Software on the Router
