@@ -22,6 +22,6 @@ Please use these status icons for the status column:
 | Sprint 3     | :heavy_check_mark:       | Chinmay | [Image RGB Capture and processing](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/7) |
 | Sprint 3     | :heavy_check_mark:       | Chinmay | [Userspace socket server](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/9) |
 | Sprint 3     | :heavy_check_mark:       | Gautama | [Userspace socket client](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/10) |
-| Sprint 3    | :x:       | Gautama & Chinmay | [Code Cleanup](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/11) |
-| Sprint 3 & Stretch   | :x:       | Chinmay | [RGB Image Processing Options](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/12) |
+| Sprint 3    | :heavy_check_mark:      | Gautama & Chinmay | [Code Cleanup](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/11) |
+| Sprint 3 & Stretch   | :heavy_check_mark:   | Chinmay | [RGB Image Processing Options](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/12) |
 
