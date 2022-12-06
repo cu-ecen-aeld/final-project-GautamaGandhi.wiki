@@ -24,4 +24,6 @@ Please use these status icons for the status column:
 | Sprint 3     | :heavy_check_mark:       | Gautama | [Userspace socket client](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/10) |
 | Sprint 3    | :heavy_check_mark:      | Gautama & Chinmay | [Code Cleanup](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/11) |
 | Sprint 3 & Stretch   | :heavy_check_mark:   | Chinmay | [RGB Image Processing Options](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/12) |
-
+| Stretch   | :heavy_check_mark:   | Chinmay | [OpenWRT Router Setup](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/12) |
+| Stretch   | :heavy_check_mark:   | Chinmay & Gautama | [Node-RED Management Interface & Control](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/12) |
+| Stretch   | :heavy_check_mark:   | Gautama| [GPIO & PWM Baremetal using mmap](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi/issues/12) |
