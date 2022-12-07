@@ -16,7 +16,7 @@ The demo video can be found here.
 The challenges I faced in this project were:
 * Adding internet connectivity via Wifi to the build for Raspberry Pi 4. The Raspberry Pi 4 was unable to connect to Wifi on booting up and the relevant packages were not visible despite being present in the buildroot/output/build folder. This was resolved by deleting the corresponding package from the buildroot/output/build folder and rebuilding the image.
 * Understanding the WS281x library and rendering an image was a challenge. This involved creating a dummy 16x16 image using MATLAB and redistribution of the R, G and B data (uint8_t) to match the format of the LED matrix. This logic had to be further adjusted based on buffer format received from the socket.
-* 
+* Synchronization between the management socket and the data socket was a challenge. This involved changing the code structure to make the management socket run on the main thread and the data socket be spawned at will in a new thread based on the command received from the management socket.
 
 ## Lessons Learned
 The lessons I learnt from this project are:
