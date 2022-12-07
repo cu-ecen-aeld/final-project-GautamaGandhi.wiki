@@ -31,6 +31,18 @@ Here is a [YouTube Video](https://youtu.be/_pBf2hGqXL8) with basic setup instruc
 * We used git to clone the [Node-RED](https://nodered.org/) code base and npm was used to build the code. 
 * Attempts to install Node-RED via npm weren't successful due to dependency issues. 
 
+Node-RED installation via NPM was not successful with the following command due to dependency issues. 
+
+*npm install node-red
+
+'npm audit fix --force' failed as well. 
+Hence the source code for Node-RED was cloned from (https://github.com/node-red/node-red) and the following commands were used to install and build the code. 
+1. npm install (install packages)
+2. npm run build (build root)
+3. npm start (start the node-red sever)
+
+In the above process, we were able to run Node-RED at localhost:1880 on the OpenWRT Raspberry Pi. 
+
 # Management Interface with TCP Socket 
 ![management_port](https://user-images.githubusercontent.com/18268460/205520316-4a42a2cc-fdb4-47f9-856a-4d06e95a9fba.jpg)
 * Node-RED is an event-driven programming interface, the programming is done using GUI elements which represent blocks of code and different blocks of code can be connected together to achieve the required functionality. 
