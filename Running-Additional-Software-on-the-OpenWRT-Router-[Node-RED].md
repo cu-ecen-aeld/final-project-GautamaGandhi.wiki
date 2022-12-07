@@ -1,6 +1,6 @@
 Since the OpenWRT Router is a Linux machine, we can run additional software which can be integrated into the project. 
 
-# What is Management Port 
+## What is Management Port 
 
 * The opkg package manager can be used to install a lot of the common software and tools like nano, git, sudo, Python, Node.js etc. 
 * We used git to clone the [Node-RED](https://nodered.org/) code base and npm was used to build the code. 
@@ -18,7 +18,7 @@ Hence the source code for Node-RED was cloned from (https://github.com/node-red/
 
 In the above process, we were able to run Node-RED at localhost:1880 on the OpenWRT Raspberry Pi. 
 
-# Management Interface with TCP Socket 
+## Management Interface with TCP Socket 
 ![management_port](https://user-images.githubusercontent.com/18268460/205520316-4a42a2cc-fdb4-47f9-856a-4d06e95a9fba.jpg)
 * Node-RED is an event-driven programming interface, the programming is done using GUI elements which represent blocks of code and different blocks of code can be connected together to achieve the required functionality. 
 * In our setup, we have a UI with control elements to manage the demo and features. This control/management data is sent over to the client and server over TCP sockets. The client and server implement a secondary management socket on a different thread to receive these messages and act on the main thread which is running the demo. The above diagram shows the implementation. 
