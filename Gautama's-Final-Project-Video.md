@@ -3,6 +3,7 @@ This page provides an overview of Gautama Gandhi's contribution to the AESD Fina
 
 # Video Outline
 The demo video can be found here.
+
 **The video demonstrates:**
 * Project Overview
 * Adding custom packages to the Raspberry Pi build.
