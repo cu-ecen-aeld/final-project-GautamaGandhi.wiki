@@ -33,7 +33,7 @@ Here is a [YouTube Video](https://youtu.be/_pBf2hGqXL8) with basic setup instruc
 
 Node-RED installation via NPM was not successful with the following command due to dependency issues. 
 
-*npm install node-red
+* npm install node-red
 
 'npm audit fix --force' failed as well. 
 Hence the source code for Node-RED was cloned from (https://github.com/node-red/node-red) and the following commands were used to install and build the code. 
