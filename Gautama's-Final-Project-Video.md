@@ -2,9 +2,15 @@
 This page provides an overview of Gautama Gandhi's contribution to the AESD Final Project-Image Streaming and Rendering on LED matrix.
 
 # Video Outline
-The demo video can be found.
+The demo video can be found here.
+**The video demonstrates:**
+* Project Overview
+* Adding custom packages to the Raspberry Pi build.
+* Demonstrate the functionality of the WS2812b LED matrix.
+* Demonstrate image render on the matrix.
+* Introduction to using mmap to access hardware registers.
+* Hardware Demo
 
-*
 ## Challenges
 The challenges I faced in this project were:
 * Adding internet connectivity via Wifi to the build for Raspberry Pi 4. The Raspberry Pi 4 was unable to connect to Wifi on booting up and the relevant packages were not visible despite being present in the buildroot/output/build folder. This was resolved by deleting the corresponding package from the buildroot/output/build folder and rebuilding the image.
