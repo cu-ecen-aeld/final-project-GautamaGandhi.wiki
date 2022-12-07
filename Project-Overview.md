@@ -9,8 +9,8 @@ The client and server applications are a part of minimal Linux images built usin
 4. Rendering the image on an RGB matrix display
 
 ## Stretch Goals
-1. Implementation of Linux Kernel Module for the WS2812 LED matrix (Implementing 1 wire protocol) (Mechanism)
-2. Adding a User Space library to accompany the Kernel module (Policy)
+1. Building a Raspberry Pi router using OpenWRT firmware and using it as the network infrastructure. 
+2. Setting up management interface UI to allow for additional control of server and client. 
 
 ## Project Motivation
 1. Understanding the kernel build process for hardware platforms.
@@ -53,6 +53,11 @@ NA
 Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-neohere97
 
 Application code will be hosted at https://github.com/cu-ecen-aeld/final-project-GautamaGandhi
+
+# Future Work
+The following contains the future work which was an earlier part of the stretch goal for the project. 
+1. Implementation of Linux Kernel Module for the WS2812 LED matrix (Implementing 1 wire protocol) (Mechanism)
+2. Adding a User Space library to accompany the Kernel module (Policy)
 
 # Group Overview
 ## Team project members:
