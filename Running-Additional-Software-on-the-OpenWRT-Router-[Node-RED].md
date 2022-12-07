@@ -1,7 +1,7 @@
 Since the OpenWRT Router is a Linux machine, we can run additional software which can be integrated into the project. 
 
-## What is Management Port 
-
+## What is a Management Port 
+Most AESD projects involve one or the other way to communicate over the network, typically TCP sockets. 
 
 Node-RED is an event-driven programming interface, the programming is done using GUI elements which represent blocks of code and different blocks of code can be connected together to achieve the required functionality. 
 
