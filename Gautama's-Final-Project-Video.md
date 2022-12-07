@@ -1,10 +1,18 @@
 # Overview
-
-* 
-*
+This page provides an overview of Gautama Gandhi's contribution to the AESD Final Project-Image Streaming and Rendering on LED matrix.
 
 # Video Outline
 * 
 ## Challenges
+The challenges I faced in this project were:
+* Adding internet connectivity via Wifi to the build for Raspberry Pi 4. The Raspberry Pi 4 was unable to connect to Wifi on booting up and the relevant packages were not visible despite being present in the buildroot/output/build folder. This was resolved by deleting the corresponding package from the buildroot/output/build folder and rebuilding the image.
+* Understanding the WS281x library and rendering an image was a challenge. This involved creating a dummy 16x16 image using MATLAB and redistribution of the R, G and B data (uint8_t) to match the format of the LED matrix. 
 * 
+
 ## Lessons Learned
+The lessons I learnt from this project are:
+* Creating a bootable custom Linux image using Buildroot and verifying its use on the hardware.
+* Adding custom packages to the root filesystem and enabling internet connectivity via Wifi to the build.
+* Learnt about networking across hardware platforms using socket communication.
+* Using the WS281x APIs to render images and any other data onto an LED matrix.
+* Use of mmap system call to map physical addresses to virtual address space of a process. This was used to access hardware peripheral registers from the userspace application.
