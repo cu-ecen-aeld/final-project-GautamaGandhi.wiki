@@ -3,7 +3,7 @@
 This page provide's an overview of Chinmay's contribution to the AESD Final Project.
 
 # Video Outline
-Demo Video -> [linkTBD](https://youtube.com)
+Demo Video -> [Link](https://youtu.be/AaUfCPVz1nc)
 * Project Overview.
 * Buildroot Setup
 * Setup of Router. 
