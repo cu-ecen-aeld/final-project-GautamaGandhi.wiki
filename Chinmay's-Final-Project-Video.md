@@ -5,6 +5,7 @@ This page provide's an overview of Chinmay's contribution to the AESD Final Proj
 # Video Outline
 Demo Video -> [linkTBD](https://youtube.com)
 * Project Overview.
+* Buildroot Setup
 * Setup of Router. 
 * Setup of Server and Camera.
 * Capturing Images and Downsampling process.
