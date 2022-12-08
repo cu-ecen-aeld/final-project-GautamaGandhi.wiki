@@ -2,7 +2,7 @@
 This page provides an overview of Gautama Gandhi's contribution to the AESD Final Project-Image Streaming and Rendering on LED matrix.
 
 # Video Outline
-The demo video can be found here.
+The demo video can be found [here](https://youtu.be/EN64cxWNQuk).
 
 **The video demonstrates:**
 * Project Overview
