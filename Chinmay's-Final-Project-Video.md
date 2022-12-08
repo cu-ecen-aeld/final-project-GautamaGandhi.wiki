@@ -8,8 +8,7 @@ Demo Video -> [linkTBD](https://youtube.com)
 * Setup of Router. 
 * Setup of Server and Camera.
 * Capturing Images and Downsampling process.
-* Show Router startup and Node-RED(managment) UI.
-* Show Server and Client connecting to management UI.
+* Node-RED Management UI. 
 * Functional Demo.
  
 ## Challenges
